@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   ping:
-    uses: khulnasoft-hq/community-lib/.github/workflows/ping3.yml@main
+    uses: khulnasoft-hq/community-lib/.github/workflows/ping4.yml@main
     secrets: inherit
     with:
       owner: khulnasoft-hq
