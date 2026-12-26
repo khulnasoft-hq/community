@@ -27,6 +27,15 @@ This repository hosts our **GitHub Discussions** — the place to ask questions,
 
 👉 **[Start a discussion](../../discussions)**
 
+## 🎯 Central issue tracker
+
+All issues across `khulnasoft-hq` repos roll up here:
+
+- **All open issues:** [github.com/issues?q=is:issue+org:khulnasoft-hq+is:open](https://github.com/issues?q=is:issue+org:khulnasoft-hq+is:open)
+- **Org Project board:** [KhulnaSoft HQ — Issue Tracker](https://github.com/orgs/khulnasoft-hq/projects) — triage, prioritize, and track work across every repo
+
+Found a bug or have a feature idea? [Open an issue](../../issues/new/choose) — our issue forms guide you through it.
+
 ## 🤝 Community guidelines
 
 - Be respectful and constructive — see the [Code of Conduct](https://github.com/khulnasoft-hq/.github/blob/main/CODE_OF_CONDUCT.md)
