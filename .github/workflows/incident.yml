@@ -29,6 +29,7 @@ permissions:
 jobs:
   incident:
     uses: khulnasoft-hq/community-lib/.github/workflows/incident-discussion.yml@main
+    secrets: inherit
     with:
       owner: khulnasoft-hq
       repo: community

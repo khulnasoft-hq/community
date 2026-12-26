@@ -11,12 +11,14 @@ permissions:
 jobs:
   label-discussions:
     uses: khulnasoft-hq/community-lib/.github/workflows/discussion-labeler.yml@main
+    secrets: inherit
     with:
       owner: khulnasoft-hq
       repo: community
 
   check-sources:
     uses: khulnasoft-hq/community-lib/.github/workflows/source-check.yml@main
+    secrets: inherit
     with:
       owner: khulnasoft-hq
       repo: community
