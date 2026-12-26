@@ -1,0 +1,38 @@
+name: Publish Incident Discussion
+
+on:
+  workflow_dispatch:
+    inputs:
+      title:
+        description: "Incident title (short)"
+        required: true
+        type: string
+      severity:
+        description: "Severity"
+        required: true
+        type: choice
+        options: [SEV1, SEV2, SEV3, SEV4]
+      summary:
+        description: "Incident summary (markdown)"
+        required: true
+        type: string
+      status:
+        description: "Status"
+        required: false
+        type: choice
+        options: [investigating, identified, monitoring, resolved]
+        default: investigating
+
+permissions:
+  contents: read
+
+jobs:
+  incident:
+    uses: khulnasoft-hq/community-lib/.github/workflows/incident-discussion.yml@main
+    with:
+      owner: khulnasoft-hq
+      repo: community
+      title: ${{ inputs.title }}
+      severity: ${{ inputs.severity }}
+      summary: ${{ inputs.summary }}
+      status: ${{ inputs.status }}
