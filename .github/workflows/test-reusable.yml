@@ -6,3 +6,5 @@ jobs:
   ping:
     uses: khulnasoft-hq/community-lib/.github/workflows/ping4.yml@main
     secrets: inherit
+    with:
+      owner: khulnasoft-hq
