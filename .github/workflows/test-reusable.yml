@@ -2,9 +2,13 @@ name: Test Reusable
 on: workflow_dispatch
 permissions:
   contents: read
+  discussions: write
 jobs:
-  ping:
-    uses: khulnasoft-hq/community-lib/.github/workflows/ping4.yml@main
+  check:
+    uses: khulnasoft-hq/community-lib/.github/workflows/source-check.yml@main
     secrets: inherit
     with:
       owner: khulnasoft-hq
+      repo: community
+      max-discussions: "5"
+      max-links: "5"
