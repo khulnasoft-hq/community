@@ -1,0 +1,8 @@
+name: Test Reusable
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  ping:
+    uses: khulnasoft-hq/community-lib/.github/workflows/ping.yml@main
+    secrets: inherit
