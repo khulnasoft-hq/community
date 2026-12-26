@@ -3,8 +3,8 @@ on: workflow_dispatch
 permissions:
   contents: read
 jobs:
-  label:
-    uses: khulnasoft-hq/community-lib/.github/workflows/discussion-labeler.yml@main
+  ping:
+    uses: khulnasoft-hq/community-lib/.github/workflows/ping2.yml@main
     secrets: inherit
     with:
       owner: khulnasoft-hq
